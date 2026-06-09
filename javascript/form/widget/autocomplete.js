@@ -222,6 +222,9 @@ var Autocomplete = new Class({
 	
 	removeList: function(input){
 		var list = input.getNext('.autocompleteList');
-		if (list){list.dispose();}
+		if (list){
+			list.setStyle('display', 'none');
+			list.dispose();
+		}
 	}
 });
